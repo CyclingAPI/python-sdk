@@ -49,7 +49,7 @@ Old editions are not all complete. `cycling.coverage.editions("rc_...")` says wh
 ## Install
 
 ```bash
-pip install git+https://github.com/CyclingAPI/python-sdk
+pip install cyclingapi
 ```
 
 Python 3.9 or newer. The only dependency is [httpx](https://www.python-httpx.org).
